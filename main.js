@@ -11,8 +11,11 @@ const renderers = {
     <li class="row">
       <span class="when">${esc(it.period)}</span>
       <div><strong>${esc(it.title)}</strong>, ${esc(it.org)}
-        ${it.detail ? `<div class="muted">${esc(it.detail)}</div>` : ""}</div>
+        ${[].concat(it.detail || []).length ? `<ul class="bullets">${[].concat(it.detail).map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}</div>
     </li>`,
+  skills: (it) => `
+    <li class="row"><span class="when">${esc(it.group)}</span>
+      <div class="tags">${it.items.map((t) => `<span>${esc(t)}</span>`).join("")}</div></li>`,
   publications: (it) => `
     <li class="pub">
       <div class="pub-title">${esc(it.title)}</div>
@@ -22,8 +25,10 @@ const renderers = {
     </li>`,
   projects: (it) => `
     <li class="card">
-      <div class="pub-title">${esc(it.title)} <span class="muted">· ${esc(it.period)}</span></div>
+      <div class="pub-title">${esc(it.title)}</div>
+      <div class="muted small-text">${esc(it.period)}${it.role ? ` · ${esc(it.role)}` : ""}</div>
       <div>${esc(it.detail)}</div>
+      ${it.tags ? `<div class="tags">${it.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
       <div class="links small">${linkList(it.links)}</div>
     </li>`,
 };
