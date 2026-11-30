@@ -7,7 +7,7 @@ const PROFILE = {
   authorName: "Leo ROH", // 논문 저자 목록에서 밑줄로 강조할 내 이름
   title: "Ph.D. Student / Researcher",
   affiliation: "Department of Computer Science, OO University",
-  photo: "assets/profile.svg", // assets 폴더에 사진을 넣고 경로를 바꾸세요
+  photo: "assets/profile.png", // assets 폴더에 사진을 넣고 경로를 바꾸세요
   bio: "여기에 2~4문장 정도의 자기소개를 적습니다. 연구 분야, 관심사, 현재 하고 있는 일 등을 간단히 소개하세요.",
   links: [
     { label: "Email", url: "mailto:you@example.com" },
