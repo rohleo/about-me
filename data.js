@@ -5,11 +5,11 @@
 const PROFILE = {
   name: "Leo ROH",
   title: "IT Engineer · SAP / ERP",
-  affiliation: "LX PANTOS 경영지원IT팀",
+  affiliation: "",
   photo: "assets/profile.png",
   bio:
     "경영학을 전공하며 컴퓨터공학을 복수전공한, 비즈니스와 IT를 함께 이해하는 엔지니어입니다. " +
-    "2025년 LX PANTOS ERP IT팀에 입사해 현재 경영지원IT팀에서 SAP FCM 모듈과 PI/PO, 사내 Master Data Management System을 담당하고 있습니다. " +
+    "현재 대기업 IT 부문에서 SAP FCM 모듈과 PI/PO, 사내 Master Data Management System을 담당하고 있습니다. " +
     "신한DS 인턴십과 금융 SW 아카데미를 거치며 현업 요구사항을 이해하고 시스템으로 풀어내는 일을 즐기게 되었습니다.",
   links: [
     { label: "GitHub", url: "https://github.com/seung-gwang" },
@@ -20,7 +20,7 @@ const EXPERIENCE = [
   {
     period: "2025.02 – 현재",
     title: "IT Engineer",
-    org: "LX PANTOS 경영지원IT팀 (입사 시 ERP IT팀)",
+    org: "현 직장 (비공개)",
     detail: [
       "SAP FCM 모듈 및 PI/PO 담당",
       "사내 Master Data Management System 담당",
