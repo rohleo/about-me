@@ -3,8 +3,8 @@
 //  섹션을 지우려면 해당 배열을 비우세요 ([]). 빈 섹션은 표시되지 않습니다.
 // ============================================================
 const PROFILE = {
-  name: "홍길동 (Gildong Hong)",
-  authorName: "Gildong Hong", // 논문 저자 목록에서 밑줄로 강조할 내 이름
+  name: "Leo ROH",
+  authorName: "Leo ROH", // 논문 저자 목록에서 밑줄로 강조할 내 이름
   title: "Ph.D. Student / Researcher",
   affiliation: "Department of Computer Science, OO University",
   photo: "assets/profile.svg", // assets 폴더에 사진을 넣고 경로를 바꾸세요
@@ -35,7 +35,7 @@ const PUBLICATIONS = [
   {
     year: 2026,
     title: "Paper Title Goes Here",
-    authors: "Gildong Hong, Co Author, Prof. Advisor",
+    authors: "Leo ROH, Co Author, Prof. Advisor",
     venue: "Conference / Journal Name",
     links: [{ label: "PDF", url: "#" }, { label: "Code", url: "#" }],
   },
